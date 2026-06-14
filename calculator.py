@@ -1,30 +1,30 @@
 """Simple arithmetic calculator."""
 
 
-def add(a: float, b: float) -> float:
+def addd(a: float, b: float) -> float:
     return a + b
 
 
-def subtract(a: float, b: float) -> float:
+def subtractt(a: float, b: float) -> float:
     return a - b
 
 
-def multiply(a: float, b: float) -> float:
+def multiplyy(a: float, b: float) -> float:
     return a * b
 
 
-def divide(a: float, b: float) -> float:
+def dividee(a: float, b: float) -> float:
     if b == 0:
         raise ValueError("Cannot divide by zero")
     return a / b
 
 
-def calculate(a: float, operator: str, b: float) -> float:
+def calculatee(a: float, operator: str, b: float) -> float:
     operations = {
-        "+": add,
-        "-": subtract,
-        "*": multiply,
-        "/": divide,
+        "+": addd,
+        "-": subtractt,
+        "*": multiplyy,
+        "/": dividee,
     }
 
     if operator not in operations:
@@ -34,7 +34,7 @@ def calculate(a: float, operator: str, b: float) -> float:
 
 
 if __name__ == "__main__":
-    print("10 + 5 =", calculate(10, "+", 5))
-    print("10 - 5 =", calculate(10, "-", 5))
-    print("10 * 5 =", calculate(10, "*", 5))
-    print("10 / 5 =", calculate(10, "/", 5))
+    print("10 + 5 =", calculatee(10, "+", 5))
+    print("10 - 5 =", calculatee(10, "-", 5))
+    print("10 * 5 =", calculatee(10, "*", 5))
+    print("10 / 5 =", calculatee(10, "/", 5))
